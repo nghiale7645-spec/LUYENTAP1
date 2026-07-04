@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Bài toán giải quyết
+##  Bài toán giải quyết
 
 Các trang thương mại điện tử hiện tại yêu cầu người dùng phải biết **đúng thông số kỹ thuật** (RAM, mAh, tên chip...) mới lọc được sản phẩm. Điều này gây khó khăn cho đa số người dùng không rành công nghệ.
 
@@ -22,7 +22,7 @@ Các trang thương mại điện tử hiện tại yêu cầu người dùng ph
 
 ---
 
-## 🏗️ Kiến trúc hệ thống
+##  Kiến trúc hệ thống
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -55,7 +55,7 @@ Các trang thương mại điện tử hiện tại yêu cầu người dùng ph
 
 ---
 
-## 📁 Cấu trúc dự án
+##  Cấu trúc dự án
 
 ```
 smart-phone-search/
@@ -66,7 +66,7 @@ smart-phone-search/
 │
 ├── notebooks/
 │   ├── 02_data_processing.ipynb      # Bước 1: Làm sạch dữ liệu
-│   └── 03_vector_embedding.ipynb     # Bước 2: Build Vector DB ⭐ chạy trước
+│   └── 03_vector_embedding.ipynb     # Bước 2: Build Vector DB  chạy trước
 │
 ├── src/
 │   ├── 03_api_server.py              # Bước 3: FastAPI Backend
@@ -79,7 +79,7 @@ smart-phone-search/
 
 ---
 
-## ⚙️ Hướng dẫn cài đặt & Chạy
+##  Hướng dẫn cài đặt & Chạy
 
 ### Yêu cầu
 - Python 3.11
@@ -133,7 +133,7 @@ python src/Giaodien.py
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 **Base URL:** `http://localhost:8000`
 
@@ -180,7 +180,7 @@ GET /search?q=điện thoại pin trâu&brand=Samsung&max_price=600&limit=5
 
 ---
 
-## 🧪 Kết quả thực nghiệm
+##  Kết quả thực nghiệm
 
 ### Ví dụ truy vấn thực tế
 
@@ -218,7 +218,7 @@ GET /search?q=điện thoại pin trâu&brand=Samsung&max_price=600&limit=5
 
 ---
 
-## 📦 requirements.txt
+##  requirements.txt
 
 ```
 torch==2.2.0
@@ -234,7 +234,7 @@ tqdm
 
 ---
 
-## 🚀 Hướng phát triển
+##  Hướng phát triển
 
 - [ ] Kết nối giao diện Desktop với ChromaDB thật (thay dữ liệu mẫu)
 - [ ] Thêm hình ảnh điện thoại từ API bên ngoài
@@ -244,15 +244,15 @@ tqdm
 
 ---
 
-## 👥 Nhóm thực hiện
+##  Nhóm thực hiện
 
 | Thành viên | Vai trò |
 |---|---|
 | Nghĩa Lê | System Integrator — API Backend, Vector DB |
-| *(Thành viên 2)* | UI Developer — Giao diện |
-| *(Thành viên 3)* | Data Analyst — Phân tích dữ liệu |
-| *(Thành viên 4)* | QC & Testing |
-| *(Thành viên 5)* | PM & Báo cáo tổng hợp |
+| Nguyễn Minh Quân | UI Developer — Giao diện |
+| Trần Huỳnh Khang | Data Analyst — Phân tích dữ liệu |
+| Nguyễn Hồ An Khang  | QC & Testing |
+| Nguyễn Phúc Khang | PM & Báo cáo tổng hợp |
 
 **GitHub:** https://github.com/nghiale7645-spec/smart-phone-search  
 **API Docs:** http://127.0.0.1:8000/docs
